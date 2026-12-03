@@ -1,0 +1,8 @@
+Step,Issue found,Action,Affected
+1,Duplicate City+Date rows,Dropped duplicates,0
+2,Negative pollutant/AQI values (impossible),Set to NaN,0
+3,Columns with more than 50% missing,Dropped columns: ['Xylene'],1
+4,Short gaps in pollutant readings,Interpolated gaps of up to 3 days per city,6298
+5,Rows with missing AQI (target variable),Dropped rows,4681
+6,AQI_Bucket missing or inconsistent,Recomputed from AQI with CPCB ranges,0
+7,Statistical outliers in PM2.5 (IQR rule),"Kept: they are real pollution spikes (winter, crop burning)",1927
