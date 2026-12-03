@@ -107,7 +107,6 @@ CodeAlpha_EDA/
 
 ## Author
 **[Mannatpreet Kaur]**
-Data Analytics Intern at CodeAlpha
 
 - LinkedIn: [https://www.linkedin.com/in/mannatpreet-kaur75/]
 
