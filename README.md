@@ -31,15 +31,6 @@ Air pollution in India is not the same everywhere or at every time of year. Unde
 - **Coverage:** 26 cities, 1 Jan 2015 to 1 Jul 2020
 - **Main columns:** `City`, `Date`, pollutants (`PM2.5`, `PM10`, `NO`, `NO2`, `NOx`, `NH3`, `CO`, `SO2`, `O3`, `Benzene`, `Toluene`, `Xylene`), `AQI`, `AQI_Bucket`
 
-## Why Only `city_day.csv`?
-The Kaggle dataset also includes station-level and hourly files (`station_day.csv`, `station_hour.csv`, `city_hour.csv`, `stations.csv`). This project uses **only `city_day.csv`**, by design:
-
-- **It matches the research questions.** Every question in this project (city ranking, Delhi's trend, seasonality, lockdown impact, winter vs monsoon) is at the **city and day** level, which is exactly what this file provides.
-- **It keeps the analysis consistent.** Working at one level of detail avoids mixing records at different granularities (city, station and hour) in a single analysis.
-- **It keeps the project focused and reproducible.** The hourly and station files are much larger, and they would add complexity without helping to answer these questions.
-
-The station-level and hourly files would be a good extension, for example to compare monitoring stations within Delhi or to study pollution by hour of the day.
-
 ## Questions Answered
 1. Which cities have the worst air quality?
 2. How has Delhi's air quality changed over the years, and in which months is it worst?
@@ -97,7 +88,7 @@ CodeAlpha_EDA/
 ├── city_day.csv                                # Dataset (from Kaggle)
 ├── city_day_cleaned.csv                        # Cleaned dataset
 ├── cleaning_log.csv                            # Record of every cleaning step
-├── images/                                     # Saved charts
+├── images.zip                                   # Saved charts
 └── README.md
 ```
 
@@ -115,11 +106,10 @@ CodeAlpha_EDA/
 4. Open `Air_Quality_in_India_Python_Project.ipynb` in Jupyter Notebook or Google Colab and run all cells.
 
 ## Author
-**[Your Name]**
+**[Mannatpreet Kaur]**
 Data Analytics Intern at CodeAlpha
 
-- LinkedIn: [your LinkedIn profile link]
-- GitHub: [your GitHub profile link]
+- LinkedIn: [https://www.linkedin.com/in/mannatpreet-kaur75/]
 
 ---
 *This project was completed as part of the CodeAlpha Data Analytics Internship.*
