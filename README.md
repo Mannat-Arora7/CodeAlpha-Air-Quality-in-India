@@ -1,6 +1,6 @@
 # Air Quality in India: What Drives Pollution, Where and When?
 
-> **CodeAlpha Data Analytics Internship | Task 2: Exploratory Data Analysis**
+> **CodeAlpha Data Analytics Internship | Exploratory Data Analysis**
 
 An exploratory analysis of daily air quality data from **26 Indian cities (Jan 2015 to Jul 2020)**. The project cleans the raw data, studies city-level and seasonal patterns, identifies the pollutants most linked to the Air Quality Index (AQI), compares air quality during the 2020 COVID-19 lockdown with 2019, and tests statistically whether Delhi's winter pollution is higher than its monsoon pollution.
 
