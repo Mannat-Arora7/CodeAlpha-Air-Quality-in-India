@@ -88,7 +88,7 @@ CodeAlpha_EDA/
 ├── city_day.csv                                # Dataset (from Kaggle)
 ├── city_day_cleaned.csv                        # Cleaned dataset
 ├── cleaning_log.csv                            # Record of every cleaning step
-├── images                                 # Saved charts
+├── images                                      # Saved charts
 └── README.md
 ```
 
