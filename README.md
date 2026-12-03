@@ -106,7 +106,7 @@ CodeAlpha_EDA/
 4. Open `Air_Quality_in_India_Python_Project.ipynb` in Jupyter Notebook or Google Colab and run all cells.
 
 ## Author
-**[Mannatpreet Kaur]**
+**Mannatpreet Kaur**
 
 - LinkedIn: [https://www.linkedin.com/in/mannatpreet-kaur75/]
 
